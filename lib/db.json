@@ -1,0 +1,68 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "image": "/product (8).jpg",
+            "galleryImages": [
+                { "id": 1, "title": "", "url": "/product (8).jpg" },
+                { "id": 2, "title": "", "url": "/product (9).jpg" },
+                { "id": 3, "title": "", "url": "/product (10).jpg" }
+            ],
+            "title": "Woden decorate",
+            "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet saepe dolore nostrum quam impedit, laborum sed explicabo!",
+            "price": 45.99
+        },
+        {
+            "id": 2,
+            "image": "/product (2).jpg",
+            "galleryImages": [
+                { "id": 1, "title": "", "url": "/product (11).jpg" },
+                { "id": 2, "title": "", "url": "/product (12).jpg" }
+            ],
+            "title": "Woden decorate",
+            "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet saepe dolore nostrum quam impedit, laborum sed explicabo!",
+            "price": 20.5
+        },
+        {
+            "id": 2,
+            "image": "/product (1).jpg",
+            "title": "Woden decorate",
+            "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet saepe dolore nostrum quam impedit, laborum sed explicabo!",
+            "price": 20.5
+        },
+        {
+            "id": 3,
+            "image": "/product (3).jpg",
+            "title": "Open woden decorate",
+            "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet saepe dolore nostrum quam impedit, laborum sed explicabo!",
+            "price": 17.0
+        },
+        {
+            "id": 4,
+            "image": "/product (4).jpg",
+            "title": "Woden cabins",
+            "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet saepe dolore nostrum quam impedit, laborum sed explicabo!",
+            "price": 49.0
+        },
+        {
+            "id": 5,
+            "image": "/product (5).jpg",
+            "title": "Kitchen cabins",
+            "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet saepe dolore nostrum quam impedit, laborum sed explicabo!",
+            "price": 23.99
+        },
+        {
+            "id": 6,
+            "image": "/product (6).jpg",
+            "title": "Woden Kitchen decorate",
+            "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet saepe dolore nostrum quam impedit, laborum sed explicabo!",
+            "price": 9.99
+        }
+    ],
+    "services": [],
+    "discounts": [
+        { "id": 1, "code": "off10", "percentage": 10 },
+        { "id": 2, "code": "off20", "percentage": 20 },
+        { "id": 3, "code": "save30", "percentage": 30 }
+    ]
+}
